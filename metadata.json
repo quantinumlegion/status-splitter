@@ -1,0 +1,6 @@
+{
+  "name": "Status Splitter",
+  "description": "Beautiful, free, completely offline local video splitter that splits long videos into 15, 30, or custom-second clips perfectly sized for WhatsApp, Instagram, or Facebook status. Built entirely for offline privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
